@@ -23,7 +23,7 @@ This analysis was developed to explore:
 
 Interactive executive dashboard combining homelessness, housing, demographic, geographic, and public-health context.
 
-[View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/p.g8118/viz/HomelessnessBetweenLouisianaMississippi1/HomelessnessPublicHealthLouisianaMississippi)
+[View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/p.g8118/viz/HomelessnessBetweenLouisianaMississippi/HomelessnessPublicHealth)
 
 [View Tableau PDF Report](Tableau_Homelessness_Public_Health_Report.pdf)
 
