@@ -66,6 +66,14 @@ The workflow included:
 **Modeling:** DAX, relational data modeling  
 **Documentation & Version Control:** GitHub
 
+## Published Datasets
+
+The standardized master datasets are publicly available
+on Kaggle for independent analysis, reproducibility,
+and further research.
+
+[Access the Homelessness & Public Health Datasets on Kaggle](https://www.kaggle.com/datasets/dataanalystpg/homelessness-and-public-health-20072024)
+
 ## Data Sources
 
 Primary sources include:
