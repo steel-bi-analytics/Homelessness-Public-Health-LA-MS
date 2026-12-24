@@ -1,0 +1,49 @@
+::group::Log message source details
+[LOCAL_PATH_REDACTED]/consolidate_results/attempt=1.log
+::endgroup::
+[2026-12-18T22:41:33.027982Z] INFO - ::group::Pre Execute
+Task Identity ti_id=01a28b51-4678-7f2c-931e-0a758b4921cd
+[2026-12-18T22:41:33.245649Z] INFO - DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags
+[2026-12-18T22:41:33.247029Z] INFO - Filling up the DagBag from steel_analytics_output_check.py
+[2026-12-18T22:41:33.268953Z] INFO - Worker startup parse complete bundle_name=dags-folder  bundle_version=null  dag_file=steel_analytics_output_check.py  bundle_prepare_ms=1  dag_file_parse_ms=21 
+[2026-12-18T22:41:33.355330Z] INFO - Task instance is in running state
+[2026-12-18T22:41:33.355576Z] INFO -  Previous state of the Task instance: TaskInstanceState.QUEUED
+[2026-12-18T22:41:33.355694Z] INFO - Current task name:consolidate_results
+[2026-12-18T22:41:33.355758Z] INFO - Dag name:steel_analytics_output_check
+[2026-12-18T22:41:33.355743Z] INFO - ::endgroup::
+[2026-12-18T22:41:33.357305Z] INFO - [
+[2026-12-18T22:41:33.357458Z] INFO -   {
+[2026-12-18T22:41:33.357527Z] INFO -     "dataset": "Kaggle_Health_Master_Data.csv",
+[2026-12-18T22:41:33.357597Z] INFO -     "encoding": "utf-8-sig",
+[2026-12-18T22:41:33.357684Z] INFO -     "records": 360,
+[2026-12-18T22:41:33.357760Z] INFO -     "columns": 4,
+[2026-12-18T22:41:33.357823Z] INFO -     "size_bytes": 18185,
+[2026-12-18T22:41:33.357902Z] INFO -     "sha256": "6867132eef91448c006684d5219ee48174b2b3eb4649b6accd02c2398f538975",
+[2026-12-18T22:41:33.357325Z] INFO - Done. Returned value was: None
+[2026-12-18T22:41:33.357441Z] INFO - ::group::Post Execute
+[2026-12-18T22:41:33.358023Z] INFO -     "structural_status": "PASSED"
+[2026-12-18T22:41:33.358129Z] INFO -   },
+[2026-12-18T22:41:33.358200Z] INFO -   {
+[2026-12-18T22:41:33.358266Z] INFO -     "dataset": "Kaggle_Homelessness_Master_Data.csv",
+[2026-12-18T22:41:33.358352Z] INFO -     "encoding": "utf-8-sig",
+[2026-12-18T22:41:33.358468Z] INFO -     "records": 108,
+[2026-12-18T22:41:33.358549Z] INFO -     "columns": 25,
+[2026-12-18T22:41:33.358650Z] INFO -     "size_bytes": 12377,
+[2026-12-18T22:41:33.358735Z] INFO -     "sha256": "ab8d4185a92a4a45fc10770e1f45d959f49923f9d6e8d2674e3ca0e49e7adf3d",
+[2026-12-18T22:41:33.358818Z] INFO -     "structural_status": "PASSED"
+[2026-12-18T22:41:33.358896Z] INFO -   },
+[2026-12-18T22:41:33.359008Z] INFO -   {
+[2026-12-18T22:41:33.359102Z] INFO -     "dataset": "Kaggle_Resources_Master_Data.csv",
+[2026-12-18T22:41:33.359164Z] INFO -     "encoding": "cp1252",
+[2026-12-18T22:41:33.359231Z] INFO -     "records": 158,
+[2026-12-18T22:41:33.359291Z] INFO -     "columns": 14,
+[2026-12-18T22:41:33.359349Z] INFO -     "size_bytes": 36674,
+[2026-12-18T22:41:33.359407Z] INFO -     "sha256": "5aa2bdd970af7dba7a385eebde752f758d1b8c0ade3dd1f7c6363c996f0aa1d3",
+[2026-12-18T22:41:33.359466Z] INFO -     "structural_status": "PASSED"
+[2026-12-18T22:41:33.359522Z] INFO -   }
+[2026-12-18T22:41:33.359581Z] INFO - ]
+[2026-12-18T22:41:33.359637Z] INFO - All master dataset structural checks passed.
+[2026-12-18T22:41:33.373666Z] INFO - Task instance in success state
+[2026-12-18T22:41:33.373904Z] INFO -  Previous state of the Task instance: TaskInstanceState.RUNNING
+[2026-12-18T22:41:33.373918Z] INFO - ::endgroup::
+[2026-12-18T22:41:33.374086Z] INFO - Task operator:<Task(_PythonDecoratedOperator): consolidate_results>

@@ -1,0 +1,24 @@
+Check,Status,Detail
+BRFSS output file exists,PASSED,BRFSS_Health_Extract.csv
+BRFSS required columns present,PASSED,All required columns present
+BRFSS row count,PASSED,Expected 144; found 144
+BRFSS years,PASSED,"Found [np.int64(2007), np.int64(2008), np.int64(2009), np.int64(2010), np.int64(2011), np.int64(2012), np.int64(2013), np.int64(2014), np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+BRFSS states,PASSED,"Found ['Louisiana', 'Mississippi']"
+BRFSS metrics,PASSED,"Found ['Adult Obesity Prevalence (%)', 'Binge Drinking Prevalence (%)', 'Frequent Mental Distress (%)', 'Uninsured Adults (%)']"
+BRFSS duplicate combinations,PASSED,Duplicates found: 0
+BRFSS missing metric values,PASSED,Missing values: 0
+BRFSS percentage range,PASSED,Invalid percentages: 0
+BRFSS respondent counts,PASSED,Invalid: 0; Missing: 0
+BRFSS source and weight fields,PASSED,Missing source variables: 0; Missing weight variables: 0
+BRFSS 2024 established benchmark,PASSED,All 2024 benchmark values match
+NVSS output file exists,PASSED,NVSS_Mortality_Extract.csv
+NVSS required columns present,PASSED,All required columns present
+NVSS row count,PASSED,Expected 126; found 126
+NVSS years,PASSED,"Found [np.int64(2007), np.int64(2008), np.int64(2009), np.int64(2010), np.int64(2011), np.int64(2012), np.int64(2013), np.int64(2014), np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+NVSS metrics,PASSED,"Found ['Chronic Liver Disease Mortality', 'Diabetes Mortality', 'Drug Overdose Mortality', 'Homicide Drug Overdose Mortality', 'Suicide Drug Overdose Mortality', 'Undetermined Drug Overdose Mortality', 'Unintentional Drug Overdose Mortality']"
+NVSS duplicate combinations,PASSED,Duplicates found: 0
+NVSS missing metric values,PASSED,Missing values: 0
+NVSS non-negative mortality counts,PASSED,Negative counts: 0
+NVSS source field,PASSED,Missing source fields: 0
+NVSS 2013 established benchmark,PASSED,All 2013 benchmark values match
+NVSS overdose intent consistency,PASSED,All 18 years reconcile
